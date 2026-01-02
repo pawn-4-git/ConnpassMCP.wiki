@@ -1,3 +1,6 @@
+# 非公式ConnpassMCPサーバーについて
+こちらのアプリケーションは非公式のConnpassのイベント検索用のMCPサーバーになります。
+
 # 必要なもの
 
 ConnpassのAPIを使用するためConnpassのAPIキーを申請して事前に発行をお願いします。
