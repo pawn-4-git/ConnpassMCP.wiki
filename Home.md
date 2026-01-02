@@ -18,3 +18,7 @@ https://github.com/pawn-4-git/ConnpassMCP/wiki/%E4%BB%95%E7%B5%84%E3%81%BF%E3%81
 # 設定方法
 
 https://github.com/pawn-4-git/ConnpassMCP/wiki/%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95
+
+# 注意事項
+
+https://github.com/pawn-4-git/ConnpassMCP/wiki/%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85
